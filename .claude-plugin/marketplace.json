@@ -16,6 +16,13 @@
       "description": "Grill → diagram → PRD → build on a branch → independent QA + final review.",
       "version": "1.0.0",
       "category": "development"
+    },
+    {
+      "name": "year-in-review",
+      "source": "./plugins/year-in-review",
+      "description": "Yearly engineering report from Azure DevOps, GitHub, Jira and a release database: monthly charts, one section per product and a combined dashboard.",
+      "version": "1.0.0",
+      "category": "productivity"
     }
   ]
 }

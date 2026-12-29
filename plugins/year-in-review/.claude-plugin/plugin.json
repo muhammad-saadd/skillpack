@@ -1,0 +1,17 @@
+{
+  "name": "year-in-review",
+  "version": "1.0.0",
+  "description": "Yearly engineering report from Azure DevOps, GitHub, Jira and a release database: monthly charts, one section per product and a combined dashboard.",
+  "author": {
+    "name": "Muhammad Saad"
+  },
+  "repository": "https://github.com/muhammad-saadd/skillpack",
+  "license": "MIT",
+  "keywords": [
+    "report",
+    "year-in-review",
+    "azure-devops",
+    "github",
+    "jira"
+  ]
+}
