@@ -161,7 +161,7 @@ This repo is also a Claude Code plugin marketplace with three plugins:
 |---|---|
 | **greyboard** | A senior staff engineer that interrogates the problem, challenges assumptions and shows the design as an HTML view before any code is written. Trigger: `/greyboard` |
 | **orangebox** | A multi-agent workflow: grill the problem → diagram → PRD + task plan → build on a local branch → independent QA + requirements-fidelity review. Includes `grill`, `architect`, `lead`, `engineer`, `qa`, `final-review` and five `eng-*` subagents. Trigger: `/orangebox <task>` |
-| **year-in-review** | A yearly engineering report from Azure DevOps, GitHub, Jira and a release database: monthly charts, one section per product and a combined dashboard. Needs Node.js 20+ and a config file for your organization. Trigger: ask for a year in review |
+| **year-in-review** | A yearly engineering report from Azure DevOps, GitHub, Jira and a release database: monthly charts, one section per product and a combined dashboard. Needs Node.js 20+ and a config file for your organization. Trigger: `/year-in-review:year-in-review`. [Install and run](plugins/year-in-review/README.md) |
 
 ```text
 /plugin marketplace add muhammad-saadd/skillpack
